@@ -61,6 +61,7 @@ export default function Contact() {
       <Titre titre="Contact">Une question, un besoin, une envie d'aider : écrivez-nous ou appelez.</Titre>
       <div className="cadre bloc contact">
         <form onSubmit={envoyer}>
+          <p className="avis">Pour l'instant, contactez-nous directement par e-mail ou par téléphone : <a href={`mailto:${asso.email}`}>{asso.email}</a> ou <a href={`tel:${asso.telephoneLien}`}>{asso.telephone}</a>.</p>
           <label>Votre message concerne
             <select name="sujet" value={sujet} onChange={(e) => setSujet(e.target.value)}>
               {Object.entries(sujets).map(([v, t]) => <option key={v} value={v}>{t}</option>)}

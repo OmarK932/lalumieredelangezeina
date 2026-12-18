@@ -121,6 +121,8 @@ input, select, textarea { width: 100%; min-height: 52px; padding: 12px 14px; bor
 textarea { resize: vertical; }
 .piege { position: absolute; left: -9999px; width: 1px; }
 .note { font-size: 1rem; }
+.avis { background: var(--or); padding: 16px 20px; border-radius: 8px; width: 100%; }
+.avis a { color: var(--encre); overflow-wrap: anywhere; }
 .retour { background: var(--or); padding: 16px 20px; border-radius: 8px; }
 aside h2 { font-size: 1.3rem; margin: 28px 0 6px; }
 aside h2:first-child { margin-top: 0; }
