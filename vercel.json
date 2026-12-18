@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/initiatives", "destination": "/actions", "permanent": true },
+    { "source": "/soutien", "destination": "/soutenir", "permanent": true }
+  ],
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
